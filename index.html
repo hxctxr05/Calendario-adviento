@@ -2464,7 +2464,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             let htmlString = '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
 
             // Eliminar también cualquier bloque residual entre 
-            htmlString = htmlString.replace(//g, '');
+            htmlString = htmlString.replace(/[\s\S]*/g, '');
 
             // Inyectar los datos incrustados
             const marker = 'const EMBEDDED_GIFT_DATA = null;';
